@@ -1,0 +1,1 @@
+﻿# LaundryPOS update channel

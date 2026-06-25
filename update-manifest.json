@@ -1,0 +1,7 @@
+﻿{
+  "version": "3.2.0",
+  "url": "https://github.com/Orcanxt/LaundryDesktopExe/releases/download/v3.2.0/LaundryPOS.exe",
+  "notes": "Adds in-app auto-update, full country dropdown with auto-filled phone code / currency / timezone.",
+  "mandatory": false,
+  "sha256": "FD1B72B7FB6427F7D4E15A5D571A30E86007E57B801955029DD03DB1A61343DF"
+}
