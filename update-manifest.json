@@ -1,7 +1,7 @@
 {
-  "version": "3.2.0",
-  "url": "https://github.com/Orcanxt/LaundryDesktopExe/releases/download/v3.2.0/LaundryPOS.exe",
-  "notes": "Adds in-app auto-update, full country dropdown with auto-filled phone code / currency / timezone.",
-  "mandatory": false,
-  "sha256": "FD1B72B7FB6427F7D4E15A5D571A30E86007E57B801955029DD03DB1A61343DF"
+    "version":  "3.4.2",
+    "url":  "https://github.com/Orcanxt/LaundryDesktopExe/releases/download/v3.4.2/LaundryPOS.exe",
+    "notes":  "v3.4.2: Order notes everywhere — POS notes box saved with Pay Bill/Drop Off, visible and editable when editing an order, printed on the receipt with full wrapping. Additional charge/discount now shown in order details and on the receipt. Payment modes from Settings drive every payment picker; Split is built-in; real mode names flow into the ledger and reports; receipt gains a per-mode payment breakdown.",
+    "mandatory":  false,
+    "sha256":  "20C92D232D40AA097C65043C2143B02B796D2309B7E9662B8CBB1EDFE6D06392"
 }
