@@ -1,7 +1,7 @@
 {
-    "version":  "3.4.2",
-    "url":  "https://github.com/Orcanxt/LaundryDesktopExe/releases/download/v3.4.2/LaundryPOS.exe",
-    "notes":  "v3.4.2: Order notes everywhere — POS notes box saved with Pay Bill/Drop Off, visible and editable when editing an order, printed on the receipt with full wrapping. Additional charge/discount now shown in order details and on the receipt. Payment modes from Settings drive every payment picker; Split is built-in; real mode names flow into the ledger and reports; receipt gains a per-mode payment breakdown.",
+    "version":  "3.6.1",
+    "url":  "https://github.com/Orcanxt/LaundryDesktopExe/releases/download/v3.6.1/LaundryPOS.exe",
+    "notes":  "The Discount and + Charge boxes at the POS now start empty instead of showing a 0, so you can type the amount straight in without clearing the zero first. An empty box still counts as no discount / no extra charge.",
     "mandatory":  false,
-    "sha256":  "20C92D232D40AA097C65043C2143B02B796D2309B7E9662B8CBB1EDFE6D06392"
+    "sha256":  "94AC35A465A3866A2689DA3EDD95E92D40D598A610A9A7E64036BC8C2A9B8D4C"
 }
