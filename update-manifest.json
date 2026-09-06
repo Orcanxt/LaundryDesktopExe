@@ -1,7 +1,7 @@
-{
-    "version":  "3.6.1",
-    "url":  "https://github.com/Orcanxt/LaundryDesktopExe/releases/download/v3.6.1/LaundryPOS.exe",
-    "notes":  "The Discount and + Charge boxes at the POS now start empty instead of showing a 0, so you can type the amount straight in without clearing the zero first. An empty box still counts as no discount / no extra charge.",
+﻿{
+    "version":  "3.8.4",
+    "url":  "https://github.com/Orcanxt/LaundryDesktopExe/releases/download/v3.8.4/LaundryPOS.exe",
+    "notes":  "Express charges now appear in the receipt\u0027s bill amount\n\n- The \"Total Bill Amnt\" line left the express surcharge out, so on an express order the printed figures did not add up - the surcharge only appeared inside \"Total Amount\". The bill amount now includes it, so Total Bill Amnt minus Discount equals Total Amount.\n- Per-item urgent pricing is unchanged: there the premium is already inside each item\u0027s price, so nothing is counted twice.",
     "mandatory":  false,
-    "sha256":  "94AC35A465A3866A2689DA3EDD95E92D40D598A610A9A7E64036BC8C2A9B8D4C"
+    "sha256":  "943F70978AD8A3CA175DA4C8EEB430E16E03D3D688FF78CD682CEC94E0038E4D"
 }
